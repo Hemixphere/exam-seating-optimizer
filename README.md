@@ -1,3 +1,5 @@
+﻿![Exam Seating Preview](./exam_seating_preview.jpg)
+
 # Algorithmic University Exam Seating & Routine Optimization Engine
 
 A **Python** combinatorial optimization engine automating room and seat allocations across university-wide multi-shift examinations, strictly enforcing a **50% anti-cheating seat isolation rule** with **100% placement verification**.
@@ -13,3 +15,4 @@ Manual university exam seating and routine scheduling across multiple department
 ## Tech Stack
 - **Language:** Python
 - **Core Concepts:** Combinatorial Optimization, Constraint Satisfaction, Automated Verification
+
